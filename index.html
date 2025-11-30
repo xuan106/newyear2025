@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>再见2025｜跨年祝福</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<style>
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    height: 100vh;
+    overflow: hidden;
+    background: radial-gradient(circle at top, #ffe6ec 0%, #1f1f2f 60%, #000000 100%);
+    font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #ffe9f0;
+    text-align: center;
+}
+
+/* 内容容器 */
+.container {
+    position: relative;
+    z-index: 2;
+    padding-top: 18vh;
+}
+
+/* 主标题 */
+.title {
+    font-size: 40px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    animation: glow 2.4s ease-in-out infinite;
+}
+
+/* 副标题 */
+.subtitle {
+    font-size: 20px;
+    opacity: 0;
+    animation: fadein 2s forwards;
+    animation-delay: 1s;
+}
+
+/* 文案 */
+.message {
+    width: 82%;
+    max-width: 460px;
+    margin: 40px auto 0;
+    font-size: 17px;
+    line-height: 1.9;
+    opacity: 0;
+    animation: fadein 3s forwards;
+    animation-delay: 2s;
+}
+
+/* 页脚小字 */
+.footer {
+    position: absolute;
+    bottom: 24px;
+    width: 100%;
+    font-size: 13px;
+    opacity: .75;
+}
+
+/* 发光动画 */
+@keyframes glow {
+    0%,100% { text-shadow: 0 0 20px #ffc3d1; opacity: 1;}
+    50%     { text-shadow: 0 0 40px #ffeef3; opacity: 0.8;}
+}
+
+/* 淡入 */
+@keyframes fadein { to { opacity: 1; } }
+
+/* 浅粉色爱心粒子 */
+.heart {
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    background: #ff9aa2;
+    transform: rotate(45deg);
+    border-radius: 3px;
+    opacity: 0.8;
+    animation: float 6.5s linear infinite;
+}
+
+.heart:before, .heart:after {
+    content: "";
+    position: absolute;
+    background: #ff9aa2;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+}
+
+.heart:before { top: -7px; left: 0; }
+.heart:after  { left: -7px; top: 0; }
+
+@keyframes float {
+    0%   { transform: translateY(0) rotate(45deg) scale(.6); opacity: 0; }
+    20%  { opacity: .9; }
+    100% { transform: translateY(-120vh) rotate(45deg) scale(1.2); opacity: 0; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="title">再见，2025</div>
+    <div class="subtitle">送给朋友<span style="color:#ffdce4;"> 姐姐</span> 的跨年祝福 ✨</div>
+
+    <div class="message">
+        又是一年匆匆而过，<br>
+        很幸运在这一年认识你、和你成为朋友。<br><br>
+        愿过去的辛苦被时间温柔安放，<br>
+        愿新的日子更顺利、更明亮。<br><br>
+        希望2026的一切，<br>
+        都比2025更好一点点。<br><br>
+        也希望姐姐每天都开开心心。🌟
+    </div>
+</div>
+
+<div class="footer">
+    愿新的一年如愿以偿，也愿你平安喜乐。
+</div>
+
+<script>
+// 生成漂浮爱心
+for (let i = 0; i < 55; i++) {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.style.left = Math.random() * 100 + 'vw';
+    heart.style.bottom = (Math.random() * -50 - 10) + 'vh';
+    heart.style.animationDuration = (5 + Math.random() * 3) + 's';
+    heart.style.animationDelay = Math.random() * 4 + 's';
+    document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
